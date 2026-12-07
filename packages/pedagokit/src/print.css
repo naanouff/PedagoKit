@@ -1,0 +1,28 @@
+/**
+ * PedagoKit — règles d’impression A4.
+ */
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .pk-print-page {
+    width: 297mm;
+    min-height: 210mm;
+    padding: 10mm 8mm;
+    break-after: page;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}

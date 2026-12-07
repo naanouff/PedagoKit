@@ -1,0 +1,11 @@
+---
+description: TDD domaine PedagoKit
+alwaysApply: true
+---
+
+# PedagoKit — TDD
+
+- `core` / `cli` purs + Vitest `environment: "node"`
+- Red → green → refactor
+- `StorageLike` injectable
+- Bug = test d’abord

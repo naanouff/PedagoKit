@@ -1,0 +1,11 @@
+---
+description: Invariants pédagogiques PedagoKit
+alwaysApply: true
+---
+
+# PedagoKit — Pédagogie
+
+- **Zéro invention** de contenu métier
+- Texte non vide ⇒ `sourceIds` ; absence ⇒ « Non documenté »
+- Points de cours : `programme` | `sourcé` ; 3–5 puces max
+- Quiz : 1 question, ≤ 4 réponses, feedback immédiat

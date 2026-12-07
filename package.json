@@ -1,0 +1,20 @@
+{
+  "name": "pedagokit-monorepo",
+  "private": true,
+  "version": "0.1.0-dev",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @pedagokit/playground",
+    "build": "npm run build -w @pedagokit/sdk && npm run build -w @pedagokit/playground",
+    "test": "npm run test -w @pedagokit/sdk",
+    "test:watch": "npm run test:watch -w @pedagokit/sdk",
+    "pack:sdk": "npm run pack -w @pedagokit/sdk"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

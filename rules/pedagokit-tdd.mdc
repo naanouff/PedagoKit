@@ -1,0 +1,21 @@
+---
+description: TDD domaine PedagoKit (core / cli)
+alwaysApply: true
+---
+
+# PedagoKit — TDD
+
+Aligné sur Hypologie `documentation/qualite-developpement.md`.
+
+## Non négociable
+
+- `@pedagokit/sdk/core` et `cli` : logique **pure**, testée sous Vitest `environment: "node"`
+- Cycle **red → green → refactor** pour reducers, layout, progression, parseurs
+- Persistance via `StorageLike` injectable (pas de `localStorage` hardcodé dans le domaine)
+- Bug = test reproductible d’abord
+- UI React : tests manuels playground / apps ; pas de logique métier dans les composants
+
+## DRY / YAGNI
+
+- Une palette tokens, un shell adaptatif, un bilan partagé QCM / schémas
+- Pas d’auth, backend, i18n, store global tant que non requis par deux apps

@@ -1,0 +1,22 @@
+---
+description: Invariants pédagogiques PedagoKit (sources, charge cognitive)
+alwaysApply: true
+---
+
+# PedagoKit — Pédagogie
+
+Aligné sur OrnithoDex (`documentation/projet/pedagogie.md`) et la qualité Hypologie.
+
+## Non négociable
+
+- **Zéro invention** de contenu métier : pas de morphologie, habitat, régime, statut sans source
+- Texte non vide ⇒ `sourceIds` non vide ; absence ⇒ « Non documenté » (jamais masquer comme un fait)
+- Points de cours : `programme` | `sourcé` ; 3–5 puces max ; une idée par puce
+- Quiz : 1 question, ≤ 4 réponses, feedback immédiat ; pas de question si média / fait absent
+- Sources visibles ou accessibles
+
+## Interdits
+
+- Remplir l’UI avec des données inventées « pour la démo »
+- Mnémotechniques qui affirment un faux fait
+- Amalgamer `programme` et `sourcé`

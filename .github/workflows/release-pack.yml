@@ -1,0 +1,26 @@
+name: Release pack
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run pack:sdk
+      - name: Upload tarball to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          FILE=$(ls packages/pedagokit/*.tgz | head -n 1)
+          gh release upload "${{ github.event.release.tag_name }}" "$FILE" --clobber

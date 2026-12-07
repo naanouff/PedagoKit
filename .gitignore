@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tgz
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+apps/playground/dist/
+packages/pedagokit/dist/
+coverage/
+.vite/
+*.tsbuildinfo
+node_modules/.tmp/

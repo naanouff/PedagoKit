@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "@pedagokit/sdk/tailwind.css";
+@import "@pedagokit/sdk/print.css";
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}

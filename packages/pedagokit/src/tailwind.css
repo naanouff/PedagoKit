@@ -1,0 +1,37 @@
+/**
+ * PedagoKit — mapping tokens → Tailwind v4 @theme.
+ * Importer après tokens.css dans les apps consommatrices.
+ */
+
+@import "./tokens.css";
+
+@theme {
+  --color-pk-bg: var(--pk-bg);
+  --color-pk-surface: var(--pk-surface);
+  --color-pk-surface-muted: var(--pk-surface-muted);
+  --color-pk-ink: var(--pk-ink);
+  --color-pk-muted: var(--pk-muted);
+  --color-pk-border: var(--pk-border);
+  --color-pk-border-strong: var(--pk-border-strong);
+  --color-pk-ok: var(--pk-ok);
+  --color-pk-ko: var(--pk-ko);
+  --color-pk-warn: var(--pk-warn);
+  --color-pk-accent: var(--pk-accent);
+  --color-pk-accent-soft: var(--pk-accent-soft);
+  --color-pk-cat-1: var(--pk-cat-1);
+  --color-pk-cat-2: var(--pk-cat-2);
+  --color-pk-cat-3: var(--pk-cat-3);
+  --color-pk-cat-4: var(--pk-cat-4);
+  --color-pk-cat-5: var(--pk-cat-5);
+  --color-pk-cat-6: var(--pk-cat-6);
+  --color-pk-cat-7: var(--pk-cat-7);
+  --color-pk-cat-8: var(--pk-cat-8);
+
+  --font-pk-display: var(--pk-font-display);
+  --font-pk-body: var(--pk-font-body);
+
+  --spacing-tap: var(--pk-tap);
+  --radius-pk: var(--pk-radius);
+  --radius-pk-sm: var(--pk-radius-sm);
+  --shadow-pk-sm: var(--pk-shadow-sm);
+}

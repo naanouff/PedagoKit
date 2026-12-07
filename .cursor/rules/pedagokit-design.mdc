@@ -1,0 +1,17 @@
+---
+description: Design System PedagoKit — éditorial épuré
+alwaysApply: true
+---
+
+# PedagoKit — Design
+
+Référence : `documentation/design-tokens.md`, `packages/pedagokit/src/tokens.css`.
+
+## Non négociable
+
+- Identité **éditoriale épurée** : fond `--pk-bg`, surfaces blanches, filets `1px`, micro-ombres — pas de DA ludique pressable ni parchemin olive/sable
+- Typo : **Plus Jakarta Sans** (display) + **Source Sans 3** (corps) — pas Inter / Roboto / Arial
+- Cibles tactiles ≥ `--pk-tap` (48 px)
+- Accent app via `--pk-accent` uniquement ; catégories via `--pk-cat-*`
+- Print : utiliser `print.css` et `.no-print`
+- Playground = référence visuelle avant migration des apps

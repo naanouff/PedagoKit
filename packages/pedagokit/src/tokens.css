@@ -1,0 +1,110 @@
+/**
+ * PedagoKit — tokens Design System éditorial épuré (haute lisibilité).
+ * Les apps surchargent `--pk-accent` et `--pk-cat-*` selon leur matière.
+ */
+
+:root {
+  /* Surfaces */
+  --pk-bg: #f7f7f5;
+  --pk-surface: #ffffff;
+  --pk-surface-muted: #efece6;
+
+  /* Encres */
+  --pk-ink: #18181b;
+  --pk-muted: #57534e;
+
+  /* Filets & ombre */
+  --pk-border: #e2e0d8;
+  --pk-border-strong: #18181b;
+  --pk-shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.06);
+
+  /* Feedback */
+  --pk-ok: #15803d;
+  --pk-ko: #b91c1c;
+  --pk-warn: #b45309;
+
+  /* Accent app (placeholder neutre — surchargeable) */
+  --pk-accent: #334155;
+  --pk-accent-soft: #e2e8f0;
+
+  /* Slots catégoriels (démo ; mapping matière en Phase 3–4) */
+  --pk-cat-1: #b45309;
+  --pk-cat-2: #0369a1;
+  --pk-cat-3: #6d28d9;
+  --pk-cat-4: #c2410c;
+  --pk-cat-5: #15803d;
+  --pk-cat-6: #be185d;
+  --pk-cat-7: #0f766e;
+  --pk-cat-8: #4338ca;
+
+  /* Typo */
+  --pk-font-display: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+  --pk-font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+
+  /* Ergonomie */
+  --pk-tap: 48px;
+  --pk-radius: 12px;
+  --pk-radius-sm: 8px;
+  --pk-stroke: 1px;
+
+  /* Safe areas */
+  --pk-safe-b: env(safe-area-inset-bottom, 0px);
+  --pk-safe-t: env(safe-area-inset-top, 0px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: var(--pk-font-body);
+  color: var(--pk-ink);
+  background: var(--pk-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+.pk-display {
+  font-family: var(--pk-font-display);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  color: var(--pk-ink);
+}
+
+a {
+  color: var(--pk-accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--pk-ink);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-print {
+  /* Masqué en @media print via print.css */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
