@@ -18,3 +18,7 @@ export function getPedagoKitMeta(): PedagoKitMeta {
     design: "editorial-clean",
   };
 }
+
+export * from "./core";
+export * from "./cli";
+
