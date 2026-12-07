@@ -1,6 +1,6 @@
 {
   "name": "@pedagokit/sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Design System éditorial et SDK pédagogique pour applications scolaires (QCM, fiches sourcées, schémas, progression).",
   "type": "module",
   "license": "MIT",
@@ -35,7 +35,7 @@
     "./ui.css": "./src/ui.css"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "build": "tsup",
     "test": "vitest run",
     "test:watch": "vitest",
     "pack": "npm run build && npm pack"
@@ -46,13 +46,20 @@
     "react-router-dom": "^7.0.0"
   },
   "peerDependenciesMeta": {
-    "react": { "optional": true },
-    "react-dom": { "optional": true },
-    "react-router-dom": { "optional": true }
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    },
+    "react-router-dom": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@types/react": "^19.1.0",
     "react": "^19.1.0",
+    "tsup": "^9.0.0",
     "typescript": "~5.9.2",
     "vitest": "^3.1.0"
   }
