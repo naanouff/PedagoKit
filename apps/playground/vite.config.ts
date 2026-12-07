@@ -23,6 +23,14 @@ export default defineConfig({
         rootDir,
         "../../packages/pedagokit/src/print.css",
       ),
+      "@pedagokit/sdk/ui.css": path.resolve(
+        rootDir,
+        "../../packages/pedagokit/src/ui.css",
+      ),
+      "@pedagokit/sdk/ui": path.resolve(
+        rootDir,
+        "../../packages/pedagokit/src/ui/index.ts",
+      ),
     },
   },
   server: {

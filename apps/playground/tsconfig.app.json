@@ -20,6 +20,8 @@
     "baseUrl": ".",
     "paths": {
       "@pedagokit/sdk": ["../../packages/pedagokit/src/index.ts"],
+      "@pedagokit/sdk/ui": ["../../packages/pedagokit/src/ui/index.ts"],
+      "@pedagokit/sdk/core": ["../../packages/pedagokit/src/core/index.ts"],
       "@pedagokit/sdk/*": ["../../packages/pedagokit/src/*"]
     }
   },

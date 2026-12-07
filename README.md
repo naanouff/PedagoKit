@@ -27,12 +27,16 @@ rules/                # règles Cursor partagées
 documentation/        # plans & journal
 ```
 
-## Exports CSS
+## Exports
 
 ```ts
 import "@pedagokit/sdk/tokens.css";
 import "@pedagokit/sdk/tailwind.css";
 import "@pedagokit/sdk/print.css";
+import "@pedagokit/sdk/ui.css";
+
+import { buildQuizQuestion, createProgressStore } from "@pedagokit/sdk/core";
+import { AppShell, QuizView, KnowledgeSheet } from "@pedagokit/sdk/ui";
 ```
 
 ## Gitflow

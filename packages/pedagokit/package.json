@@ -8,7 +8,9 @@
     "dist",
     "src/tokens.css",
     "src/tailwind.css",
-    "src/print.css"
+    "src/print.css",
+    "src/ui/styles.css",
+    "src/ui.css"
   ],
   "exports": {
     ".": {
@@ -29,7 +31,8 @@
     },
     "./tokens.css": "./src/tokens.css",
     "./tailwind.css": "./src/tailwind.css",
-    "./print.css": "./src/print.css"
+    "./print.css": "./src/print.css",
+    "./ui.css": "./src/ui.css"
   },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",

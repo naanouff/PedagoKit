@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "@pedagokit/sdk/tailwind.css";
 @import "@pedagokit/sdk/print.css";
+@import "../../../packages/pedagokit/src/ui.css";
 
 html,
 body,

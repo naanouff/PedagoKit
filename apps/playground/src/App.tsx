@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { getPedagoKitMeta } from "@pedagokit/sdk";
+import { AppShell } from "@pedagokit/sdk/ui";
 import { DesignBoard } from "./DesignBoard";
 
 export type ViewportId = "mobile" | "ipad" | "print";
@@ -21,47 +22,63 @@ export default function App() {
   const frame = VIEWPORTS.find((v) => v.id === viewport)!;
 
   return (
-    <div className="min-h-dvh bg-pk-bg text-pk-ink">
-      <header className="no-print sticky top-0 z-20 border-b border-pk-border bg-pk-surface/95 backdrop-blur-sm">
-        <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-3 px-4 py-3">
-          <div>
-            <p className="font-pk-display text-lg font-semibold tracking-tight">
-              PedagoKit
-            </p>
-            <p className="text-sm text-pk-muted">
-              Playground · {meta.design} · v{meta.version}
-            </p>
-          </div>
-          <div
-            className="inline-flex flex-wrap gap-1 rounded-[var(--pk-radius)] border border-pk-border bg-pk-surface-muted p-1"
-            role="group"
-            aria-label="Viewport"
+    <AppShell
+      brand={
+        <span>
+          PedagoKit
+          <span
+            style={{
+              display: "block",
+              fontSize: "0.75rem",
+              fontWeight: 500,
+              color: "var(--pk-muted)",
+            }}
           >
-            {VIEWPORTS.map((v) => (
-              <button
-                key={v.id}
-                type="button"
-                aria-pressed={viewport === v.id}
-                className={`min-h-tap rounded-[var(--pk-radius-sm)] px-3 text-sm font-semibold ${
-                  viewport === v.id
-                    ? "bg-pk-ink text-pk-surface"
-                    : "text-pk-muted hover:bg-pk-surface"
-                }`}
-                onClick={() => setViewport(v.id)}
-              >
-                {v.label}
-              </button>
-            ))}
-          </div>
+            {meta.design} · v{meta.version}
+          </span>
+        </span>
+      }
+      pathname="/"
+      nav={[
+        { href: "/", label: "Playground", end: true },
+        { href: "#tokens", label: "Tokens" },
+        { href: "#components", label: "UI" },
+      ]}
+      bottomNav={[
+        { href: "/", label: "Accueil", end: true },
+        { href: "#tokens", label: "Tokens" },
+        { href: "#components", label: "UI" },
+      ]}
+      hideChrome={viewport === "print"}
+    >
+      <div className="no-print mx-auto flex max-w-[1400px] flex-wrap items-center justify-end gap-2 px-4 py-3">
+        <div
+          className="inline-flex flex-wrap gap-1 rounded-[var(--pk-radius)] border border-pk-border bg-pk-surface-muted p-1"
+          role="group"
+          aria-label="Viewport"
+        >
+          {VIEWPORTS.map((v) => (
+            <button
+              key={v.id}
+              type="button"
+              aria-pressed={viewport === v.id}
+              className={`min-h-tap rounded-[var(--pk-radius-sm)] px-3 text-sm font-semibold ${
+                viewport === v.id
+                  ? "bg-pk-ink text-pk-surface"
+                  : "text-pk-muted hover:bg-pk-surface"
+              }`}
+              onClick={() => setViewport(v.id)}
+            >
+              {v.label}
+            </button>
+          ))}
         </div>
-      </header>
+      </div>
 
-      <main className="mx-auto flex max-w-[1400px] justify-center px-4 py-6">
+      <main className="mx-auto flex max-w-[1400px] justify-center px-4 pb-6">
         <div
           className={`overflow-hidden border border-pk-border bg-pk-surface shadow-pk-sm ${
-            viewport === "print"
-              ? "rounded-none"
-              : "rounded-[20px]"
+            viewport === "print" ? "rounded-none" : "rounded-[20px]"
           }`}
           style={{
             width: `min(100%, ${frame.width}px)`,
@@ -71,6 +88,6 @@ export default function App() {
           <DesignBoard viewport={viewport} />
         </div>
       </main>
-    </div>
+    </AppShell>
   );
 }

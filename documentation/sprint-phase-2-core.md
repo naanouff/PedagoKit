@@ -16,6 +16,8 @@ Extraire en TDD les moteurs pédagogiques partagés dans `@pedagokit/sdk/core` (
 - [x] `core/schema` — labelLayout + exerciseReducer
 - [x] `core/browse` — createBrowseStore
 - [x] `cli` — parseCoursePoints, extractSection
-- [x] Vitest vert (45+ tests)
-- [ ] Composants React `ui/` (AppShell, QuizView, …) — suite
+- [x] Vitest vert (47 tests)
+- [x] Composants React `ui/` + `ui.css` (AppShell, QuizView, InteractiveSchema, …)
+- [x] Playground branché sur les composants réels
 - [ ] Release `v0.1.0` + tarball
+- [ ] Remote GitHub `naanouff/PedagoKit`
