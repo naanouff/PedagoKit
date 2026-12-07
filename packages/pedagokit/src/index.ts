@@ -3,7 +3,7 @@
  * Préférer les subpaths `./core`, `./ui`, `./cli`, `./tokens.css`.
  */
 
-export const PEDAGOKIT_VERSION = "0.1.0-dev";
+export const PEDAGOKIT_VERSION = "0.1.0";
 
 export type PedagoKitMeta = {
   name: "PedagoKit";
