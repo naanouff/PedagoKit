@@ -10,5 +10,7 @@
 - [x] Playground 3 viewports
 - [x] Règles Cursor `rules/`
 - [x] CI GitHub Actions
+- [x] Phase 2 core + CLI (voir [sprint-phase-2-core.md](sprint-phase-2-core.md)) — 47 tests
 - [ ] Validation visuelle explicite (OK utilisateur)
-- [ ] Remote GitHub `naanouff/PedagoKit`
+- [ ] Composants React `ui/`
+- [ ] Remote GitHub `naanouff/PedagoKit` + release `v0.1.0`
