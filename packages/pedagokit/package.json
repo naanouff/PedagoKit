@@ -1,6 +1,6 @@
 {
   "name": "@pedagokit/sdk",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Design System éditorial et SDK pédagogique pour applications scolaires (QCM, fiches sourcées, schémas, progression).",
   "type": "module",
   "license": "MIT",

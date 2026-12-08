@@ -35,4 +35,22 @@ describe("extractSection", () => {
     expect(section).toContain("**[programme]** A");
     expect(section).not.toContain("## Sources");
   });
+
+  it("keeps multi-line tables (not only the first row)", () => {
+    const md = `## Identité
+
+| Champ | Valeur | Source |
+|-------|--------|--------|
+| Nom scientifique | Agapornis fischeri | bac-pro-tcva-liste |
+| Nom commun | Inséparable de Fischer | bac-pro-tcva-liste |
+
+## Description
+
+Texte.
+`;
+    const section = extractSection(md, "Identité");
+    expect(section).toContain("Nom scientifique");
+    expect(section).toContain("Nom commun");
+    expect(section).not.toContain("## Description");
+  });
 });

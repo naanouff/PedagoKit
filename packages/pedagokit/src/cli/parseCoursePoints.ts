@@ -20,15 +20,17 @@ export function parseCoursePoints(markdownBlock: string): CoursePoint[] {
   return points;
 }
 
-/** Extrait le corps sous un titre `## …` jusqu’au prochain `##`. */
+/**
+ * Extrait le corps sous un titre `## …` jusqu’au prochain `##`.
+ * Attention : ne pas utiliser `$` avec le flag `m` (fin de chaque ligne).
+ */
 export function extractSection(
   markdown: string,
   heading: string,
 ): string | null {
   const escaped = heading.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const re = new RegExp(
-    `^##\\s+${escaped}\\s*\\r?\\n([\\s\\S]*?)(?=^##\\s+|$)`,
-    "m",
+    `(?:^|\\n)##\\s+${escaped}\\s*\\r?\\n([\\s\\S]*?)(?=\\n##\\s+|$)`,
   );
   const m = markdown.match(re);
   return m ? m[1]!.trim() : null;
